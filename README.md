@@ -48,7 +48,7 @@
   </tr>
 </table>
 
-<br><br>
+<br>
 
 <div align="center">
   <img src="https://img.shields.io/badge/📍%20LOCALISATION-Angers%2C%20France%20🇫🇷-1E3A8A?style=for-the-badge&labelColor=000000&logoColor=white" />
